@@ -1,0 +1,281 @@
+/* Global Reset */
+* {
+    box-sizing: border-box;
+}
+
+/* General Page Styles*/
+body {
+     font-family: Arial, Helvetica, sans-serif;
+     background-color:#F7F7F4;
+     text-align: center;
+     color: #2A4B3C;
+     font-size: 1.125rem;
+     line-height: 1.6;
+}
+
+header { 
+    text-align: center;
+}
+
+h1 {
+     text-align: center;
+     font-size: 2.5rem;
+     line-height: 1.1;
+}
+
+h2 {
+     color: #E06A3B;
+     line-height: 1.1;
+}
+
+nav {
+    background-color: #E06A3B;
+    padding: 10px;
+    text-align: center;
+}
+
+.site-footer a {
+    background-color: #F7F7F4;
+    color: #2A4B3C;
+    text-align: center;
+    padding: 20px;
+    text-decoration: none;
+}
+
+/* Color Palette Classes*/
+
+/* SHARED STYLES: All boxes get these rules */
+.swatch {
+    width: 100%;
+    margin-block-end: 20px;
+    padding: 20px;
+    border: none; /* Default Border */
+    border-radius: 15px;
+    color: white; /* Default text color inside boxes*/
+}
+
+/* UNIQUE STYLES: Update the HEX codes below */
+
+/* 1. Primary Color */
+.primary {
+    background-color: #2A4B3C; 
+    color: #000000; /* CHANGE THIS */
+}
+
+/* 2. Accent Color */
+.accent {
+    background-color: #E06A3B;
+    color: #000000;  /* CHANGE THIS */
+}
+
+/* 3. Text/Light Color */
+.text {
+    background-color: #F7F7F4; /* CHANGE THIS */
+    color: #000000; /* Dark text for light background */
+}
+
+/* Link States */
+a {
+    color: #2A4B3C;
+    padding: 10px;
+    border: 2px solid transparent;
+}
+
+a:hover,
+a:focus-visible {
+    color: white;
+    background-color: #2A4B3C;
+}
+
+section {
+    margin-block-end: 2rem;
+}
+
+
+/* CTA Box Styling */
+.cta-box {
+    max-width: 650px;
+    margin: 60px auto;
+    background-color: #FCE8D5;
+    color: #2A4B3C;
+    padding: 2rem;
+    border: 2px solid #E06A3B;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.cta-box .cta-heading {
+    color: #2A4B3C;
+    background-color: transparent;
+    font-size: 1.8rem;
+}
+
+.cta-heading {
+    color: #F7F7F4;
+}
+
+/* CTA Button Styling */
+.cta-button {
+    background-color: #E06A3B;
+    color: #F7F7F4;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+.cta-button:hover {
+    background-color: #2A4B3C;
+    color: white;
+}
+
+.nav-link,
+.footer-link {
+    text-decoration: none;
+}
+
+
+.highlight {
+    background-color: #FCE8D5;
+    color: #2A4B3C;
+    font-weight: bold;
+    padding: 3px 6px;
+    border-radius: 4px;
+}
+
+/* Final W3C Validation Check: Passed November 15, 2026 */
+
+
+
+/* Responsive Layout */
+
+img,
+figure {
+    max-inline-size: 100%;
+}
+
+img {
+    display: block;
+}
+
+.wrapper {
+    max-inline-size: 1100px;
+    margin-inline: auto;
+    padding-inline: 2rem;
+}
+
+.two-column-layout {
+    display: grid;
+    gap: 60px;
+}
+
+@media (width > 700px) {
+    .two-column-layout {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* List Marker Styling */
+li::marker {
+    content: "➔ ";
+    color: #E67E22;
+}
+
+/* Hero Section */
+.hero-section {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+        url("../images/walking-path.jpg");
+    background-size: cover;
+    background-position: center top;
+    min-height: 60vh;
+    padding: 4rem 2rem;
+}
+
+.hero-section p {
+    color: white;
+}
+
+/* Component Texture */
+.climber-bg {
+    color: white;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+        url("../images/texture.new.jpg"),
+        url("../images/simple-steps.jpg");
+    background-size: cover, cover, cover;
+    background-position: center;
+    padding: 24px;
+}
+
+/* Descendant Selector */
+.climber-bg strong {
+    color: #ffeb3b;
+}
+
+/* Text Shadow */
+.climber-bg p,
+.climber-bg li {
+    text-shadow: 1px 1px 3px #000;
+}
+
+/* Shared Primary Header */
+.primary-header {
+    text-align: center;
+}
+
+/* Active Page Highlight */
+.active-page {
+    background-color: #2A4B3C;
+    color: #F7F7F4;
+    text-decoration: underline;
+}
+
+/* Primary Navigation */
+.primary-navigation ul {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* Trail Stewards Unique Grid*/
+.steward-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+
+    @media (width > 700px) {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* Compact Hero for Trail Safety */
+.compact-hero {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+        url("../images/walking-path.jpg");
+    background-size: cover;
+    background-position: center;
+    min-height: 30vh;
+    padding: 2rem;
+    color: white;
+}
+
+/* Center Trail Safety Image */
+figure img {
+    margin-inline: auto;
+}
+
+figure figcaption {
+    text-align: center;
+}
+
+/* Figure Caption Styling */
+figcaption {
+    font-size: 0.9rem;
+    font-style: italic;
+    margin-top: 8px;
+}
